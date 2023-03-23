@@ -6,4 +6,4 @@
 
 - [view cat](https://github.com/seoyeon-double-7/HelloGit/wiki/SecondPage)
 
-- [[SecondPage]]
+- [[Click Here |SecondPage]]
